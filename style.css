@@ -1516,3 +1516,30 @@ img {
     margin-top: 20px;
     letter-spacing: 0.5px;
 }
+
+/* APEX MANTIS DIGITAL CLOCK */
+
+.digital-clock {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 15px 25px;
+    background: rgba(16, 16, 31, 0.8);
+    border: 1px solid rgba(138, 43, 226, 0.4);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.digital-clock span {
+    color: #00bfff;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 0 0 12px rgba(0, 191, 255, 0.5);
+}
+
+.digital-clock p {
+    color: #a970ff;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+}
