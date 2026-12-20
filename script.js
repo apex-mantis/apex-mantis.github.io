@@ -113,21 +113,33 @@ if (yearElement) {
 
 // APEX MANTIS LIVE DIGITAL CLOCK
 
-function updateClock() {
-    const clockElement = document.getElementById("live-clock");
+function startDigitalClock() {
 
-    if (clockElement) {
-        const currentTime = new Date();
+    const clock = document.getElementById("live-clock");
 
-        clockElement.textContent = currentTime.toLocaleTimeString(
-            "en-GB",
-            {
-                hour12: false
-            }
-        );
+    if (!clock) {
+        console.error("Digital clock element not found.");
+        return;
     }
+
+    function updateClock() {
+        const now = new Date();
+
+        clock.textContent = now.toLocaleTimeString("en-GB", {
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit",
+            hour12: false
+        });
+    }
+
+    updateClock();
+
+    setInterval(updateClock, 1000);
 }
 
-updateClock();
-
-setInterval(updateClock, 1000);
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", startDigitalClock);
+} else {
+    startDigitalClock();
+}
