@@ -593,3 +593,60 @@ if (soundToggle) {
     });
 
 }
+
+// APEX MANTIS THEME SWITCHER
+
+const themeButtons = document.querySelectorAll(".theme-btn");
+
+themeButtons.forEach(button => {
+
+    button.addEventListener("click", function () {
+
+        const selectedTheme = this.dataset.theme;
+
+        // Apply selected theme
+        if (selectedTheme === "purple") {
+            document.documentElement.removeAttribute("data-theme");
+        } else {
+            document.documentElement.setAttribute(
+                "data-theme",
+                selectedTheme
+            );
+        }
+
+        // Update active button
+        themeButtons.forEach(btn => {
+            btn.classList.remove("active");
+            btn.setAttribute("aria-pressed", "false");
+        });
+
+        this.classList.add("active");
+        this.setAttribute("aria-pressed", "true");
+
+        // Remember the selected theme
+        localStorage.setItem("apex-mantis-theme", selectedTheme);
+
+    });
+
+});
+
+// LOAD SAVED THEME
+
+const savedTheme = localStorage.getItem("apex-mantis-theme");
+
+if (savedTheme) {
+
+    if (savedTheme === "purple") {
+        document.documentElement.removeAttribute("data-theme");
+    } else {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+    }
+
+    themeButtons.forEach(button => {
+        const isActive = button.dataset.theme === savedTheme;
+
+        button.classList.toggle("active", isActive);
+        button.setAttribute("aria-pressed", String(isActive));
+    });
+
+}
