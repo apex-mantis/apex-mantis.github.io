@@ -1707,3 +1707,27 @@ img {
     color: #a970ff;
     text-shadow: 0 0 12px rgba(169, 112, 255, 0.6);
 }
+
+/* APEX MANTIS NAVIGATION UNDERLINE */
+
+nav a {
+    position: relative;
+    text-decoration: none;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #8a2be2, #00bfff);
+    box-shadow: 0 0 8px #00bfff;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
