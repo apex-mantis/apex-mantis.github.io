@@ -1032,3 +1032,17 @@ nav a.active {
     color: #a970ff;
     text-shadow: 0 0 10px rgba(169, 112, 255, 0.6);
 }
+
+/* NAVIGATION SPACING */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+}
+
+nav a {
+    padding: 8px 0;
+    transition: color 0.3s ease;
+}
