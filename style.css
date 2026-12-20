@@ -1474,3 +1474,35 @@ img {
         max-width: 280px;
     }
 }
+
+/* SOCIAL CONNECTIONS */
+
+.social-connections {
+    margin-top: 55px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(138, 43, 226, 0.3);
+}
+
+.social-connections h3 {
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+.social-connections a {
+    display: inline-block;
+    padding: 12px 30px;
+    color: #a970ff;
+    border: 1px solid #8a2be2;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.social-connections a:hover {
+    color: #ffffff;
+    background: #8a2be2;
+    box-shadow: 0 0 18px rgba(138, 43, 226, 0.4);
+    transform: translateY(-4px);
+}
