@@ -497,3 +497,31 @@ projectModal.addEventListener("keydown", function (event) {
         }
     }
 });
+
+// CUSTOM CURSOR
+
+const customCursor = document.getElementById("custom-cursor");
+
+if (customCursor) {
+
+    document.addEventListener("mousemove", function (event) {
+        customCursor.style.left = event.clientX + "px";
+        customCursor.style.top = event.clientY + "px";
+    });
+
+    const hoverElements = document.querySelectorAll(
+        "a, button, input, textarea"
+    );
+
+    hoverElements.forEach(element => {
+
+        element.addEventListener("mouseenter", function () {
+            customCursor.classList.add("cursor-hover");
+        });
+
+        element.addEventListener("mouseleave", function () {
+            customCursor.classList.remove("cursor-hover");
+        });
+
+    });
+}
