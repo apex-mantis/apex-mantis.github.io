@@ -2037,3 +2037,54 @@ nav a.active::after {
         font-size: 11px;
     }
 }
+
+/* APEX MANTIS THEME SYSTEM */
+
+/* DEFAULT PURPLE THEME */
+:root {
+    --theme-primary: #a970ff;
+    --theme-secondary: #00bfff;
+}
+
+/* NEON GREEN THEME */
+:root[data-theme="green"] {
+    --theme-primary: #39ff14;
+    --theme-secondary: #00ffaa;
+}
+
+/* CRIMSON RED THEME */
+:root[data-theme="red"] {
+    --theme-primary: #ff3155;
+    --theme-secondary: #ff7043;
+}
+
+/* APPLY THEME COLOURS */
+nav a:hover,
+nav a.active,
+h1,
+h2,
+.section-title {
+    color: var(--theme-primary);
+}
+
+button:hover,
+.theme-btn.active {
+    border-color: var(--theme-primary);
+}
+
+#custom-cursor {
+    border-color: var(--theme-primary);
+}
+
+#scroll-progress {
+    background: linear-gradient(
+        90deg,
+        var(--theme-primary),
+        var(--theme-secondary)
+    );
+}
+
+::selection {
+    background: var(--theme-primary);
+    color: white;
+}
