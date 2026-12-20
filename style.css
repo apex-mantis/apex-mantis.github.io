@@ -1106,3 +1106,83 @@ nav a {
         font-size: 14px;
     }
 }
+
+/* MOBILE STATISTICS AND JOURNEY */
+
+@media (max-width: 600px) {
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 20px 10px;
+    }
+
+    .stat-card h3 {
+        font-size: 28px;
+    }
+
+    .stat-card p {
+        font-size: 12px;
+    }
+
+    .timeline {
+        margin-top: 35px;
+    }
+
+    .timeline-item {
+        padding-left: 48px;
+    }
+
+    .timeline-content {
+        padding: 18px;
+    }
+
+    .timeline-content h3 {
+        font-size: 17px;
+    }
+
+    .timeline-content p {
+        font-size: 14px;
+    }
+}
+
+/* MOBILE CONTACT SECTION */
+
+@media (max-width: 600px) {
+    .contact {
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    .contact h2 {
+        font-size: 28px;
+    }
+
+    .contact p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .contact a {
+        overflow-wrap: anywhere;
+    }
+}
+
+/* ANIMATED HERO LOGO GLOW */
+
+.hero img {
+    filter: drop-shadow(0 0 12px rgba(138, 43, 226, 0.5));
+    animation: logoGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes logoGlow {
+    from {
+        filter: drop-shadow(0 0 10px rgba(138, 43, 226, 0.4));
+    }
+
+    to {
+        filter: drop-shadow(0 0 25px rgba(0, 191, 255, 0.7));
+    }
+}
