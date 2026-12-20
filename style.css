@@ -1696,3 +1696,14 @@ img {
 .project-card:hover::before {
     left: 100%;
 }
+
+/* PROJECT TITLE GLOW */
+
+.project-card h3 {
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.project-card:hover h3 {
+    color: #a970ff;
+    text-shadow: 0 0 12px rgba(169, 112, 255, 0.6);
+}
