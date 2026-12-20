@@ -436,8 +436,27 @@ detailsButtons.forEach(button => {
     });
 });
 
-closeModal.addEventListener("click", function () {
+let lastFocusedButton = null;
+
+detailsButtons.forEach(button => {
+    button.addEventListener("click", function () {
+
+        lastFocusedButton = this;
+
+    });
+});
+
+function closeProjectModal() {
     projectModal.classList.remove("active");
+
+    if (lastFocusedButton) {
+        lastFocusedButton.focus();
+    }
+}
+
+closeModal.addEventListener("click", closeProjectModal);
+
+});
 });
 
 projectModal.addEventListener("click", function (event) {
