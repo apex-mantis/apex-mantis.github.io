@@ -390,7 +390,15 @@ const projectDetails = {
         status: "Completed",
         github: "https://github.com/apex-mantis/dice-rolling-game"
     }
-};
+},
+
+        rps: {
+        title: "Rock Paper Scissors",
+        description: "A planned Python game that will explore conditional statements, user input, random choices and game logic.",
+        technologies: ["Python", "Conditionals", "Random Module"],
+        status: "Planned",
+        github: "https://github.com/apex-mantis/python-learning-journey"
+    };
 
 detailsButtons.forEach(button => {
     button.addEventListener("click", function () {
