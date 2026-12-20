@@ -1,53 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Apex Mantis | Aspiring AI Engineer & Technology Enthusiast</title>
+    <meta name="google-site-verification" content="Vqsi0TjLWTHyh09KczM4f2VWyZ0B7s9N8VirOJ8XxnY" />
+
+    <title>APEX MANTIS | Aspiring AI Engineer & Technology Enthusiast</title>
 
     <meta name="description" content="Welcome to Apex Mantis, the portfolio of an aspiring AI engineer exploring Python, programming, artificial intelligence and emerging technologies.">
-    <!-- Open Graph Metadata -->
-<meta property="og:title" content="APEX MANTIS | Building Intelligence">
-<meta property="og:description" content="Explore my journey into AI engineering, programming and technology.">
-<meta property="og:image" content="https://raw.githubusercontent.com/apex-mantis/apex-mantis.github.io/main/apex-mantis-logo.jpg">
-<meta property="og:url" content="https://apex-mantis.github.io/">
-<meta property="og:type" content="website">
 
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="APEX MANTIS">
-<meta name="twitter:description" content="Building Intelligence. Creating Possibilities.">
-<meta name="twitter:image" content="https://raw.githubusercontent.com/apex-mantis/apex-mantis.github.io/main/apex-mantis-logo.jpg">
-
-    <meta name="keywords" content="Apex Mantis, aspiring AI engineer, Python developer, programming, artificial intelligence, technology portfolio">
+    <meta name="keywords" content="Apex Mantis, AI engineering, Python, programming, artificial intelligence, technology">
 
     <meta name="author" content="Stephen Tuabu">
-
     <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="APEX MANTIS | Building Intelligence">
+    <meta property="og:description" content="Explore my journey into AI engineering, programming and technology.">
+    <meta property="og:image" content="https://raw.githubusercontent.com/apex-mantis/apex-mantis.github.io/main/apex-mantis-logo.jpg">
+    <meta property="og:url" content="https://apex-mantis.github.io/">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="APEX MANTIS">
+    <meta name="twitter:description" content="Building Intelligence. Creating Possibilities.">
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/apex-mantis/apex-mantis.github.io/main/apex-mantis-logo.jpg">
 
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="favicon.png">
 </head>
 <body>
 
+    <!-- CUSTOM CURSOR -->
+<div id="custom-cursor"></div>
+
+<!-- SCROLL PROGRESS BAR -->
+<div id="scroll-progress"></div>
+    
+    <!-- SKIP TO CONTENT -->
+<a href="#main-content" class="skip-link">
+    Skip to main content
+</a>
+<!-- LOADING SCREEN -->
+<div id="page-loader">
+    <div class="loader-content">
+        <h2>APEX MANTIS</h2>
+        <div class="loader-spinner"></div>
+        <p>Building Intelligence...</p>
+    </div>
+</div>
+
+    <script>
+    // LOADING SCREEN FALLBACK
+
+    function hidePageLoader() {
+        const loader = document.getElementById("page-loader");
+
+        if (loader) {
+            loader.classList.add("loader-hidden");
+
+            setTimeout(() => {
+                loader.remove();
+            }, 700);
+        }
+    }
+
+    window.addEventListener("load", hidePageLoader);
+
+    // Prevent the loading screen from staying indefinitely
+    setTimeout(hidePageLoader, 5000);
+</script>
+    
 <header>
     <div class="logo">
-    <img src="apex-mantis-logo.jpg" alt="Apex Mantis Logo">
-    <span>APEX MANTIS</span>
-</div>
+        <img
+            src="apex-mantis-logo.jpg"
+            alt="APEX MANTIS futuristic robotic praying mantis logo"
+        >
+        <span>APEX MANTIS</span>
+    </div>
 
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
     </nav>
 </header>
 
+<main id="main-content">
+        
+</header>
+
 <section id="home" class="hero">
+
+    <div id="particles-container"></div>
+
+    <div id="mouse-glow"></div>
 
     <div class="hero-content">
 
@@ -58,6 +111,17 @@
             INTELLIGENCE.<br>
             <span>CREATING POSSIBILITIES.</span>
         </h1>
+
+        <p class="typing-line">
+    <span id="typing-text"></span><span class="typing-cursor">|</span>
+</p>
+
+      <!-- LIVE DIGITAL CLOCK -->
+<div class="digital-clock">
+    <span id="live-clock">00:00:00</span>
+    <p>GHANA STANDARD TIME</p>
+    <div id="live-date">Loading date...</div>
+</div>
 
         <p class="description">
             I'm an aspiring AI Engineer passionate about
@@ -85,48 +149,122 @@
         <img src="apex-mantis-logo.jpg" alt="Apex Mantis">
     </div>
 
+<!-- SCROLL INDICATOR -->
+<a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+    <span></span>
+    <span></span>
+    <span></span>
+</a>
+    
 </section>
 
-<section id="about" class="about-section">
+<!-- ABOUT SECTION -->
 
-    <p class="section-intro">BEHIND THE CODE</p>
+<section id="about" class="about">
+    <div class="section-container">
 
-    <h2>About Me</h2>
+        <h2>About APEX MANTIS</h2>
 
-    <div class="about-content">
-
-        <div class="about-text">
+        <div class="about-content">
 
             <h3>Curiosity Drives Innovation.</h3>
 
             <p>
-                I'm an aspiring AI Engineer and technology enthusiast
-                with a growing passion for programming, artificial
-                intelligence and innovation.
+                APEX MANTIS represents a journey driven by curiosity,
+                creativity and the desire to understand technology.
             </p>
 
             <p>
-                My journey is built around curiosity, continuous learning
-                and the desire to understand how technology works.
-                I'm currently developing my programming skills,
-                exploring Python and building practical projects.
+                I am an aspiring AI engineer exploring the world of
+                programming, artificial intelligence and emerging
+                technologies.
             </p>
 
             <p>
-                My long-term vision is to become a highly skilled
-                AI Engineer capable of creating intelligent solutions
-                that make a meaningful difference.
+                My journey is built around continuous learning,
+                experimentation and developing practical projects.
+                Every challenge is an opportunity to grow and discover
+                new possibilities.
             </p>
 
-            <p class="about-motto">
+            <h3 class="about-vision">The Vision</h3>
+
+            <p>
+                To develop intelligent technologies, solve meaningful
+                problems and contribute to a future shaped by innovation.
+            </p>
+
+            <div class="about-motto">
                 Think Beyond. Build Beyond.
-            </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+  <!-- MY JOURNEY -->
+
+<section id="journey" class="journey">
+
+    <div class="section-container">
+
+        <h2>My Journey</h2>
+
+        <p class="section-subtitle">
+            Every great achievement begins with a willingness to learn.
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <span>01</span>
+                    <h3>Discovering Technology</h3>
+                    <p>
+                        Developing an interest in programming,
+                        computers and the possibilities of technology.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <span>02</span>
+                    <h3>Learning Python</h3>
+                    <p>
+                        Exploring programming fundamentals,
+                        functions, loops and problem-solving.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <span>03</span>
+                    <h3>Building Projects</h3>
+                    <p>
+                        Applying programming knowledge through
+                        practical projects and experimentation.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <span>04</span>
+                    <h3>Exploring Artificial Intelligence</h3>
+                    <p>
+                        Working towards a deeper understanding
+                        of artificial intelligence and machine learning.
+                    </p>
+                </div>
+            </div>
 
         </div>
 
     </div>
 
-</section>
+</section>  
 
 <section id="skills" class="skills-section">
 
@@ -144,118 +282,327 @@
         <div class="skill-card">
             <h3>Python</h3>
             <p>Programming fundamentals and problem solving.</p>
-            <span>Currently Learning</span>
+
+            <span>Basic — Currently Learning</span>
+
+            <div class="skill-indicator" role="img" aria-label="Python skill level: Basic">
+                <span class="filled"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
         </div>
 
         <div class="skill-card">
             <h3>HTML</h3>
             <p>Building the structure of websites.</p>
-            <span>Currently Learning</span>
+
+            <span>Not Yet Developed</span>
+
+            <div class="skill-indicator" role="img" aria-label="HTML skill level: Not yet developed">
+                <span></span><span></span><span></span><span></span>
+            </div>
         </div>
 
         <div class="skill-card">
             <h3>CSS</h3>
             <p>Designing beautiful and responsive interfaces.</p>
-            <span>Currently Learning</span>
+
+            <span>Not Yet Developed</span>
+
+            <div class="skill-indicator" role="img" aria-label="CSS skill level: Not yet developed">
+                <span></span><span></span><span></span><span></span>
+            </div>
         </div>
 
         <div class="skill-card">
             <h3>JavaScript</h3>
             <p>Exploring interactive web development.</p>
-            <span>Upcoming</span>
+
+            <span>Not Yet Developed</span>
+
+            <div class="skill-indicator" role="img" aria-label="JavaScript skill level: Not yet developed">
+                <span></span><span></span><span></span><span></span>
+            </div>
         </div>
 
         <div class="skill-card">
             <h3>Artificial Intelligence</h3>
             <p>Exploring intelligent systems and machine learning.</p>
+
             <span>Future Focus</span>
+
+            <div class="skill-indicator" role="img" aria-label="Artificial Intelligence skill level: Not yet developed">
+                <span></span><span></span><span></span><span></span>
+            </div>
         </div>
 
     </div>
 
 </section>
 
-<section id="projects" class="projects-section">
+<!-- PROJECT STATISTICS -->
 
-    <p class="section-intro">WHAT I'VE BEEN BUILDING</p>
+<section class="project-stats">
+    <div class="stats-container">
 
-    <h2>My Projects</h2>
-
-    <p class="projects-description">
-        Turning knowledge into practical experience,
-        one project at a time.
-    </p>
-
-    <div class="projects-container">
-
-        <div class="project-card">
-            <h3>Python Calculator</h3>
-            <p>A Python project for performing basic mathematical operations.</p>
-            <span>Python | Programming</span>
-            <a href="#">Coming Soon</a>
+        <div class="stat-card">
+            <h3>02</h3>
+            <p>Completed Projects</p>
         </div>
 
-        <div class="project-card">
-            <h3>Dice Rolling Game</h3>
-            <p>A simple interactive dice simulation built with Python.</p>
-            <span>Python | Game Development</span>
-            <a href="#">Coming Soon</a>
+        <div class="stat-card">
+            <h3>01</h3>
+            <p>Project in Progress</p>
         </div>
 
-        <div class="project-card">
-            <h3>Rock Paper Scissors</h3>
-            <p>A game exploring conditional statements and programming logic.</p>
-            <span>Python | Logic</span>
-            <a href="#">Coming Soon</a>
+        <div class="stat-card">
+            <h3>01</h3>
+            <p>Upcoming Project</p>
         </div>
 
-        <div class="project-card">
-            <h3>Future AI Project</h3>
-            <p>Exploring intelligent systems and practical AI applications.</p>
-            <span>Artificial Intelligence</span>
-            <a href="#">In Development</a>
+        <div class="stat-card">
+            <h3>05</h3>
+            <p>Technologies Explored</p>
         </div>
 
     </div>
-
 </section>
 
-<section id="contact" class="contact-section">
+    <!-- PROJECTS SECTION -->
+<section id="projects" class="projects">
+    <div class="section-container">
 
-    <p class="section-intro">LET'S CONNECT</p>
+        <h2>Featured Projects</h2>
 
-    <h2>Connect With Me</h2>
+        <p class="section-subtitle">
+            Exploring ideas, developing skills and building practical solutions.
+        </p>
 
-    <p class="contact-description">
-        Have an idea, question or opportunity?
-        I'd be happy to connect and explore possibilities.
-    </p>
+        <!-- PROJECT SEARCH -->
+<div class="project-search">
+    <input
+        type="text"
+        id="project-search"
+        placeholder="Search projects..."
+        aria-label="Search projects"
+    >
+</div>
+        
+        <!-- PROJECT FILTER BUTTONS -->
+        <div class="project-filters">
 
-    <div class="contact-cards">
+            <button class="filter-btn active" data-filter="all">
+                All Projects
+            </button>
 
-        <div class="contact-card">
-            <h3>GitHub</h3>
-            <p>Explore my coding journey and projects.</p>
+            <button class="filter-btn" data-filter="python">
+                Python
+            </button>
+
+            <button class="filter-btn" data-filter="ai">
+                AI & Technology
+            </button>
+
+        </div>
+
+        <div class="project-grid">
+
+            <!-- PYTHON CALCULATOR -->
+            <div class="project-card" data-category="python">
+
+                <h3>Python Calculator</h3>
+
+                <p>
+                    A beginner Python project demonstrating
+                    mathematical operations and programming fundamentals.
+                </p>
+
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Functions</span>
+                    <span>Conditionals</span>
+                </div>
+
+                <span class="project-status">Completed</span>
+
+                <button class="details-btn" data-project="calculator">
+    View Details →
+</button>
+
+                <a href="https://github.com/apex-mantis/python-learning-journey"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Project →
+                </a>
+
+            </div>
+
+            <!-- DICE ROLLING GAME -->
+            <div class="project-card" data-category="python">
+
+                <h3>Dice Rolling Game</h3>
+
+                <p>
+                    A Python game that simulates rolling dice
+                    using random number generation.
+                </p>
+
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Random Module</span>
+                    <span>Loops</span>
+                </div>
+
+                <span class="project-status">Completed</span>
+
+                <button class="details-btn" data-project="dice">
+    View Details →
+</button>
+
+                <a href="https://github.com/apex-mantis/dice-rolling-game"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Project →
+                </a>
+
+            </div>
+
+            <!-- ROCK PAPER SCISSORS -->
+            <div class="project-card" data-category="python">
+
+                <h3>Rock Paper Scissors</h3>
+
+                <p>
+                    A planned Python game exploring conditional
+                    statements, user input and game logic.
+                </p>
+
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Game Logic</span>
+                </div>
+
+                <span class="project-status">Planned</span>
+
+                <button class="details-btn" data-project="rps">
+    View Details →
+</button>
+
+            </div>
+
+            <!-- FUTURE AI PROJECT -->
+            <div class="project-card" data-category="ai">
+
+                <h3>Future AI Project</h3>
+
+                <p>
+                    Exploring artificial intelligence and
+                    developing intelligent solutions.
+                </p>
+
+                <div class="project-tech">
+                    <span>Artificial Intelligence</span>
+                    <span>Python</span>
+                </div>
+
+                <span class="project-status">Coming Soon</span>
+
+                <button class="details-btn" data-project="futureAI">
+    View Details →
+</button>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- PROJECT DETAILS POPUP -->
+<div id="project-modal"
+     class="project-modal"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="modal-title"
+     aria-describedby="modal-description">
+
+    <div class="modal-content">
+
+      <button id="close-modal"
+        class="close-modal"
+        aria-label="Close project details">
+            &times;
+        </button>
+
+        <h2 id="modal-title">Project Title</h2>
+
+        <p id="modal-description">
+            Project description goes here.
+        </p>
+
+        <div id="modal-technologies"></div>
+
+        <span id="modal-status"></span>
+
+        <a id="modal-github" href="#" target="_blank" rel="noopener noreferrer">
+            View on GitHub →
+        </a>
+
+    </div>
+
+</div>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+
+    <div class="section-container">
+
+        <h2>Let's Connect</h2>
+
+        <p class="contact-intro">
+            Have an interesting idea, a technology question,
+            or an opportunity to collaborate?
+            I'd be glad to hear from you.
+        </p>
+
+        <div class="contact-buttons">
 
             <a href="https://github.com/apex-mantis"
                target="_blank"
-               rel="noopener noreferrer">
-                Visit My GitHub
+               rel="noopener noreferrer"
+               class="contact-btn">
+                Explore My GitHub
             </a>
-        </div>
 
-        <div class="contact-card">
-            <h3>Email</h3>
-            <p>Reach me through email.</p>
-
-            <a href="mailto:tuabustephen27@gmail.com">
+            <a href="mailto:tuabustephen27@gmail.com"
+               class="contact-btn">
                 Send Me an Email
             </a>
+
         </div>
+
+        <!-- SOCIAL CONNECTIONS -->
+<div class="social-connections">
+
+    <h3>Connect With APEX MANTIS</h3>
+
+    <a href="https://github.com/apex-mantis"
+       target="_blank"
+       rel="noopener noreferrer">
+        GitHub
+    </a>
+
+</div>
+
+        <p class="contact-note">
+            Building connections. Sharing ideas. Exploring possibilities.
+        </p>
 
     </div>
 
 </section>
+    
+    </main>
 
 <footer class="main-footer">
 
@@ -284,11 +631,32 @@
     </div>
 
     <div class="footer-bottom">
-        <p>© 2026 Apex Mantis. Think Beyond. Build Beyond.</p>
+        <p class="footer-copyright">
+    &copy; <span id="current-year">2026</span>
+    APEX MANTIS. All rights reserved.
+</p>
         <p>Always Learning. Always Evolving.</p>
     </div>
 
-</footer><button id="backToTop" title="Back to Top">↑</button>
+</footer><button
+    id="backToTop"
+    title="Back to Top"
+    aria-label="Scroll back to the top of the page"
+>
+    ↑
+</button>
+
+    <!-- SOUND TOGGLE -->
+<button id="sound-toggle" aria-label="Turn sound on">
+    🔇 Sound OFF
+</button>
+
+    <!-- THEME SELECTOR -->
+<div id="theme-selector">
+    <button class="theme-btn active" data-theme="purple">Purple</button>
+    <button class="theme-btn" data-theme="green">Green</button>
+    <button class="theme-btn" data-theme="red">Red</button>
+</div>
 
 <script src="script.js"></script>
 
