@@ -389,8 +389,7 @@ const projectDetails = {
         technologies: ["Python", "Random Module", "Loops"],
         status: "Completed",
         github: "https://github.com/apex-mantis/dice-rolling-game"
-    }
-},
+    },
 
         rps: {
         title: "Rock Paper Scissors",
@@ -406,7 +405,8 @@ const projectDetails = {
         technologies: ["Python", "Artificial Intelligence", "Machine Learning"],
         status: "Coming Soon",
         github: "https://github.com/apex-mantis"
-    };
+    }
+};
 
 detailsButtons.forEach(button => {
     button.addEventListener("click", function () {
