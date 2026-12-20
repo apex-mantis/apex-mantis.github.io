@@ -907,3 +907,51 @@ nav a:hover::after {
     color: #b8b8c9;
     font-size: 14px;
 }
+
+/* PROFESSIONAL ABOUT SECTION */
+
+.about {
+    padding: 90px 8%;
+    background: linear-gradient(
+        135deg,
+        rgba(20, 10, 40, 0.8),
+        rgba(5, 10, 25, 0.95)
+    );
+}
+
+.about-content {
+    max-width: 850px;
+    margin: 40px auto 0;
+    padding: 35px;
+    background: rgba(16, 16, 31, 0.8);
+    border: 1px solid rgba(138, 43, 226, 0.3);
+    border-radius: 18px;
+    line-height: 1.9;
+}
+
+.about-content h3 {
+    color: #a970ff;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.about-content p {
+    color: #c5c5d5;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.about-vision {
+    margin-top: 30px;
+}
+
+.about-motto {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(138, 43, 226, 0.3);
+    color: #a970ff;
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    letter-spacing: 1px;
+}
