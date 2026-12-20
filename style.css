@@ -2216,3 +2216,33 @@ button:hover,
     }
 
 }
+
+/* APEX MANTIS VISUAL REFINEMENT */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.7;
+    letter-spacing: 0.2px;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+section h2 {
+    line-height: 1.2;
+    letter-spacing: 1px;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
