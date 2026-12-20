@@ -296,3 +296,36 @@ if (backToTop) {
     });
 
 }
+
+// APEX MANTIS SKILL INDICATOR ANIMATION
+
+const skillCards = document.querySelectorAll(".skill-card");
+
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+
+    skillCards.forEach(card => {
+        card.classList.add("animate-indicators");
+    });
+
+} else {
+
+    const skillObserver = new IntersectionObserver((entries, observer) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.add("animate-indicators");
+                observer.unobserve(entry.target);
+            }
+
+        });
+
+    }, {
+        threshold: 0.3
+    });
+
+    skillCards.forEach(card => {
+        skillObserver.observe(card);
+    });
+
+}
