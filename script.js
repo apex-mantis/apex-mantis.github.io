@@ -247,3 +247,25 @@ if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     });
 
 } 
+
+// APEX MANTIS SCROLL PROGRESS
+
+const scrollProgress = document.getElementById("scroll-progress");
+
+window.addEventListener("scroll", function () {
+
+    const scrollTop = document.documentElement.scrollTop;
+
+    const scrollHeight =
+        document.documentElement.scrollHeight -
+        document.documentElement.clientHeight;
+
+    const progress = scrollHeight > 0
+        ? (scrollTop / scrollHeight) * 100
+        : 0;
+
+    if (scrollProgress) {
+        scrollProgress.style.width = progress + "%";
+    }
+
+});
