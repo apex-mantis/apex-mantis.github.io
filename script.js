@@ -58,3 +58,47 @@ window.addEventListener("load", function () {
         }, 700);
     }
 });
+
+// APEX MANTIS TYPING EFFECT
+
+const typingText = document.getElementById("typing-text");
+
+const typingWords = [
+    "Aspiring AI Engineer",
+    "Technology Enthusiast",
+    "Python Programmer",
+    "Future Innovator"
+];
+
+let wordIndex = 0;
+let characterIndex = 0;
+let deleting = false;
+
+function typeEffect() {
+    if (!typingText) return;
+
+    const currentWord = typingWords[wordIndex];
+
+    if (deleting) {
+        characterIndex--;
+    } else {
+        characterIndex++;
+    }
+
+    typingText.textContent = currentWord.substring(0, characterIndex);
+
+    let speed = deleting ? 50 : 100;
+
+    if (!deleting && characterIndex === currentWord.length) {
+        deleting = true;
+        speed = 1500;
+    } else if (deleting && characterIndex === 0) {
+        deleting = false;
+        wordIndex = (wordIndex + 1) % typingWords.length;
+        speed = 500;
+    }
+
+    setTimeout(typeEffect, speed);
+}
+
+typeEffect();
