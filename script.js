@@ -432,6 +432,7 @@ detailsButtons.forEach(button => {
         document.getElementById("modal-github").href = project.github;
 
         projectModal.classList.add("active");
+        closeModal.focus();
     });
 });
 
@@ -450,5 +451,30 @@ projectModal.addEventListener("click", function (event) {
 document.addEventListener("keydown", function (event) {
     if (event.key === "Escape") {
         projectModal.classList.remove("active");
+    }
+});
+
+// PROJECT POPUP KEYBOARD NAVIGATION
+
+projectModal.addEventListener("keydown", function (event) {
+
+    if (event.key === "Tab") {
+
+        const focusableElements = projectModal.querySelectorAll(
+            'button:not([disabled]), a[href], input:not([disabled])'
+        );
+
+        const firstElement = focusableElements[0];
+        const lastElement = focusableElements[focusableElements.length - 1];
+
+        if (event.shiftKey && document.activeElement === firstElement) {
+            event.preventDefault();
+            lastElement.focus();
+        }
+
+        else if (!event.shiftKey && document.activeElement === lastElement) {
+            event.preventDefault();
+            firstElement.focus();
+        }
     }
 });
