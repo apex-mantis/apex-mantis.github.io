@@ -506,11 +506,18 @@
 </section>
 
     <!-- PROJECT DETAILS POPUP -->
-<div id="project-modal" class="project-modal">
+<div id="project-modal"
+     class="project-modal"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="modal-title"
+     aria-describedby="modal-description">
 
     <div class="modal-content">
 
-        <button id="close-modal" class="close-modal" aria-label="Close popup">
+      <button id="close-modal"
+        class="close-modal"
+        aria-label="Close project details">
             &times;
         </button>
 
