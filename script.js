@@ -117,15 +117,13 @@ function startDigitalClock() {
 
     const clock = document.getElementById("live-clock");
 
-    if (!clock) {
-        console.error("Digital clock element not found.");
-        return;
-    }
+    if (!clock) return;
 
     function updateClock() {
         const now = new Date();
 
         clock.textContent = now.toLocaleTimeString("en-GB", {
+            timeZone: "Africa/Accra",
             hour: "2-digit",
             minute: "2-digit",
             second: "2-digit",
@@ -134,7 +132,6 @@ function startDigitalClock() {
     }
 
     updateClock();
-
     setInterval(updateClock, 1000);
 }
 
