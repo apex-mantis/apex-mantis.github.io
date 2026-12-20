@@ -187,3 +187,28 @@ if (
         particlesContainer.appendChild(particle);
     }
 }
+
+// APEX MANTIS INTERACTIVE MOUSE GLOW
+
+const hero = document.querySelector(".hero");
+const mouseGlow = document.getElementById("mouse-glow");
+
+if (hero && mouseGlow) {
+
+    hero.addEventListener("mousemove", function (event) {
+
+        const rect = hero.getBoundingClientRect();
+
+        const x = event.clientX - rect.left;
+        const y = event.clientY - rect.top;
+
+        mouseGlow.style.left = x + "px";
+        mouseGlow.style.top = y + "px";
+
+        mouseGlow.style.opacity = "1";
+    });
+
+    hero.addEventListener("mouseleave", function () {
+        mouseGlow.style.opacity = "0";
+    });
+}
