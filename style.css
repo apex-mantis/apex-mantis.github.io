@@ -2507,3 +2507,32 @@ footer a:hover {
         padding: 35px 15px 20px;
     }
 }
+
+/* HERO SECTION LAYOUT FIX */
+
+.hero {
+    text-align: left;
+}
+
+.hero .description {
+    margin: 25px 0;
+}
+
+.hero .hero-image img {
+    width: 100%;
+    max-width: 420px;
+}
+
+@media (max-width: 850px) {
+    .hero {
+        text-align: center;
+    }
+
+    .hero .description {
+        margin: 25px auto;
+    }
+
+    .hero .hero-image img {
+        max-width: 320px;
+    }
+}
