@@ -398,6 +398,14 @@ const projectDetails = {
         technologies: ["Python", "Conditionals", "Random Module"],
         status: "Planned",
         github: "https://github.com/apex-mantis/python-learning-journey"
+    },
+
+        futureAI: {
+        title: "Future AI Project",
+        description: "An upcoming project focused on exploring artificial intelligence, machine learning and the development of intelligent solutions.",
+        technologies: ["Python", "Artificial Intelligence", "Machine Learning"],
+        status: "Coming Soon",
+        github: "https://github.com/apex-mantis"
     };
 
 detailsButtons.forEach(button => {
