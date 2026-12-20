@@ -1610,3 +1610,23 @@ img {
         opacity: 0;
     }
 }
+
+/* INTERACTIVE MOUSE GLOW */
+
+#mouse-glow {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(138, 43, 226, 0.18),
+        rgba(0, 191, 255, 0.08),
+        transparent 70%
+    );
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
