@@ -2564,3 +2564,29 @@ footer a:hover {
         grid-template-columns: 1fr;
     }
 }
+
+/* PROJECTS SECTION LAYOUT FIX */
+
+#projects .project-grid,
+#projects .projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    max-width: 1150px;
+    margin: 40px auto;
+    align-items: stretch;
+}
+
+#projects .project-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+}
+
+@media (max-width: 600px) {
+    #projects .project-grid,
+    #projects .projects-container {
+        grid-template-columns: 1fr;
+    }
+}
