@@ -110,3 +110,24 @@ const yearElement = document.getElementById("current-year");
 if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
 }
+
+// APEX MANTIS LIVE DIGITAL CLOCK
+
+function updateClock() {
+    const clockElement = document.getElementById("live-clock");
+
+    if (clockElement) {
+        const currentTime = new Date();
+
+        clockElement.textContent = currentTime.toLocaleTimeString(
+            "en-GB",
+            {
+                hour12: false
+            }
+        );
+    }
+}
+
+updateClock();
+
+setInterval(updateClock, 1000);
