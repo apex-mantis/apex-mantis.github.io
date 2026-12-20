@@ -1025,3 +1025,10 @@ nav a:hover::after {
     color: #b8b8c9;
     line-height: 1.7;
 }
+
+/* ACTIVE NAVIGATION LINK */
+
+nav a.active {
+    color: #a970ff;
+    text-shadow: 0 0 10px rgba(169, 112, 255, 0.6);
+}
