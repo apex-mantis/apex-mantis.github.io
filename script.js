@@ -520,3 +520,76 @@ if (customCursor) {
 
     });
 }
+
+// APEX MANTIS SOUND SYSTEM
+
+const soundToggle = document.getElementById("sound-toggle");
+
+let soundEnabled = false;
+let audioContext = null;
+
+function playClickSound() {
+
+    if (!soundEnabled) return;
+
+    if (!audioContext) {
+        audioContext = new (window.AudioContext || window.webkitAudioContext)();
+    }
+
+    if (audioContext.state === "suspended") {
+        audioContext.resume();
+    }
+
+    const oscillator = audioContext.createOscillator();
+    const gain = audioContext.createGain();
+
+    oscillator.connect(gain);
+    gain.connect(audioContext.destination);
+
+    oscillator.type = "sine";
+    oscillator.frequency.setValueAtTime(600, audioContext.currentTime);
+    oscillator.frequency.exponentialRampToValueAtTime(
+        300,
+        audioContext.currentTime + 0.1
+    );
+
+    gain.gain.setValueAtTime(0.08, audioContext.currentTime);
+    gain.gain.exponentialRampToValueAtTime(
+        0.001,
+        audioContext.currentTime + 0.1
+    );
+
+    oscillator.start();
+    oscillator.stop(audioContext.currentTime + 0.1);
+}
+
+if (soundToggle) {
+
+    soundToggle.addEventListener("click", function () {
+
+        soundEnabled = !soundEnabled;
+
+        soundToggle.textContent = soundEnabled
+            ? "🔊 Sound ON"
+            : "🔇 Sound OFF";
+
+        soundToggle.setAttribute(
+            "aria-label",
+            soundEnabled ? "Turn sound off" : "Turn sound on"
+        );
+
+        if (soundEnabled) {
+            playClickSound();
+        }
+
+    });
+
+    document.querySelectorAll("a, button").forEach(element => {
+
+        if (element === soundToggle) return;
+
+        element.addEventListener("click", playClickSound);
+
+    });
+
+}
