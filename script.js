@@ -461,15 +461,15 @@ closeModal.addEventListener("click", closeProjectModal);
 
 projectModal.addEventListener("click", function (event) {
     if (event.target === projectModal) {
-        projectModal.classList.remove("active");
+        closeProjectModal();
     }
 });
 
 // CLOSE PROJECT POPUP WITH ESCAPE KEY
 
 document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape") {
-        projectModal.classList.remove("active");
+    if (event.key === "Escape" && projectModal.classList.contains("active")) {
+        closeProjectModal();
     }
 });
 
