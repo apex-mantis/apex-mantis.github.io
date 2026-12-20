@@ -212,3 +212,38 @@ if (hero && mouseGlow) {
         mouseGlow.style.opacity = "0";
     });
 }
+
+// APEX MANTIS SCROLL REVEAL ANIMATIONS
+
+const revealElements = document.querySelectorAll(
+    "section:not(.hero) .section-container, .project-card, .timeline-item, .stat-card"
+);
+
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+
+    const revealObserver = new IntersectionObserver((entries) => {
+
+        entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+
+                entry.target.classList.add("visible");
+
+                revealObserver.unobserve(entry.target);
+            }
+
+        });
+
+    }, {
+        threshold: 0.15
+    });
+
+    revealElements.forEach((element) => {
+
+        element.classList.add("reveal");
+
+        revealObserver.observe(element);
+
+    });
+
+} 
