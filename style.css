@@ -1258,3 +1258,52 @@ nav a {
         opacity: 0;
     }
 }
+
+/* FUTURISTIC HERO BACKGROUND */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 20% 50%,
+            rgba(138, 43, 226, 0.16),
+            transparent 45%
+        ),
+        radial-gradient(
+            circle at 80% 50%,
+            rgba(0, 191, 255, 0.12),
+            transparent 45%
+        ),
+        #050510;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background: rgba(138, 43, 226, 0.12);
+    filter: blur(100px);
+    top: -100px;
+    left: -100px;
+    animation: backgroundFloat 8s ease-in-out infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes backgroundFloat {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(150px, 100px);
+    }
+}
+
+.hero-content,
+.hero-image {
+    position: relative;
+    z-index: 1;
+}
