@@ -111,17 +111,20 @@ if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
 }
 
-// APEX MANTIS LIVE DIGITAL CLOCK
+// APEX MANTIS LIVE DIGITAL CLOCK AND DATE
 
 function startDigitalClock() {
 
     const clock = document.getElementById("live-clock");
+    const date = document.getElementById("live-date");
 
-    if (!clock) return;
+    if (!clock || !date) return;
 
     function updateClock() {
+
         const now = new Date();
 
+        // Update Ghana time
         clock.textContent = now.toLocaleTimeString("en-GB", {
             timeZone: "Africa/Accra",
             hour: "2-digit",
@@ -129,6 +132,15 @@ function startDigitalClock() {
             second: "2-digit",
             hour12: false
         });
+
+        // Update Ghana date
+        date.textContent = now.toLocaleDateString("en-GB", {
+            timeZone: "Africa/Accra",
+            weekday: "long",
+            day: "2-digit",
+            month: "long",
+            year: "numeric"
+        }).toUpperCase();
     }
 
     updateClock();
