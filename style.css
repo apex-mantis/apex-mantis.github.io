@@ -850,3 +850,21 @@ nav a:hover::after {
 .project-card a:hover {
     color: #ffffff;
 }
+
+/* PROJECT TECHNOLOGY BADGES */
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.project-tech span {
+    font-size: 11px;
+    color: #b99aff;
+    background: rgba(138, 43, 226, 0.12);
+    border: 1px solid rgba(138, 43, 226, 0.3);
+    padding: 5px 10px;
+    border-radius: 20px;
+}
