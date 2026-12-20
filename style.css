@@ -1046,3 +1046,17 @@ nav a {
     padding: 8px 0;
     transition: color 0.3s ease;
 }
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 600px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 15px 22px;
+        padding: 15px 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+}
