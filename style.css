@@ -2590,3 +2590,37 @@ footer a:hover {
         grid-template-columns: 1fr;
     }
 }
+
+/* CONTACT SECTION LAYOUT FIX */
+
+#contact {
+    text-align: center;
+}
+
+#contact .contact-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 35px auto;
+}
+
+#contact .contact-buttons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 150px;
+}
+
+@media (max-width: 600px) {
+    #contact .contact-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #contact .contact-buttons a {
+        width: 100%;
+        max-width: 280px;
+    }
+}
