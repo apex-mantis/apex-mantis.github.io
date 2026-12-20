@@ -1844,3 +1844,9 @@ nav a.active::after {
         font-size: 12px;
     }
 }
+
+/* TEMPORARY LOADING SCREEN FIX */
+
+#page-loader {
+    display: none !important;
+}
