@@ -2021,8 +2021,10 @@ nav a.active::after {
 .theme-btn:hover,
 .theme-btn.active {
     background: #a970ff;
-    color: white;
+    color: #080510;
+    border-color: #a970ff;
     box-shadow: 0 0 12px rgba(169, 112, 255, 0.5);
+    font-weight: 700;
 }
 
 @media (max-width: 600px) {
