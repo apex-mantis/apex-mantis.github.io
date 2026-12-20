@@ -330,43 +330,65 @@ if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
 
 }
 
-// APEX MANTIS PROJECT FILTERING
+// APEX MANTIS PROJECT FILTERING AND SEARCH
 
 const filterButtons = document.querySelectorAll(".filter-btn");
 const projectCards = document.querySelectorAll(".project-card");
+const projectSearch = document.getElementById("project-search");
 
+let selectedFilter = "all";
+
+// FILTER PROJECTS
+function filterProjects() {
+
+    const searchTerm = projectSearch
+        ? projectSearch.value.toLowerCase().trim()
+        : "";
+
+    projectCards.forEach(card => {
+
+        const category = card.dataset.category;
+        const projectContent = card.textContent.toLowerCase();
+
+        const matchesCategory =
+            selectedFilter === "all" || category === selectedFilter;
+
+        const matchesSearch =
+            projectContent.includes(searchTerm);
+
+        if (matchesCategory && matchesSearch) {
+            card.classList.remove("hidden");
+        } else {
+            card.classList.add("hidden");
+        }
+
+    });
+
+}
+
+// FILTER BUTTONS
 filterButtons.forEach(button => {
 
     button.addEventListener("click", function () {
 
-        const selectedFilter = this.dataset.filter;
+        selectedFilter = this.dataset.filter;
 
-        // Update active button
         filterButtons.forEach(btn => {
             btn.classList.remove("active");
         });
 
         this.classList.add("active");
 
-        // Filter projects
-        projectCards.forEach(card => {
-
-            const category = card.dataset.category;
-
-            if (
-                selectedFilter === "all" ||
-                category === selectedFilter
-            ) {
-                card.classList.remove("hidden");
-            } else {
-                card.classList.add("hidden");
-            }
-
-        });
+        filterProjects();
 
     });
 
 });
+
+// SEARCH INPUT
+if (projectSearch) {
+    projectSearch.addEventListener("input", filterProjects);
+}
 
 // PROJECT DETAILS POPUP
 
