@@ -272,21 +272,21 @@ window.addEventListener("scroll", function () {
 
 // APEX MANTIS BACK-TO-TOP BUTTON
 
-const backToTop = document.getElementById("backToTop");
+const backToTopButton = document.getElementById("backToTop");
 
-if (backToTop) {
+if (backToTopButton) {
 
     window.addEventListener("scroll", function () {
 
         if (window.scrollY > 400) {
-            backToTop.classList.add("show");
+            backToTopButton.classList.add("show");
         } else {
-            backToTop.classList.remove("show");
+            backToTopButton.classList.remove("show");
         }
 
     });
 
-    backToTop.addEventListener("click", function () {
+    backToTopButton.addEventListener("click", function () {
 
         window.scrollTo({
             top: 0,
