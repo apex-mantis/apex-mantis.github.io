@@ -1734,20 +1734,20 @@ nav a.active::after {
 
 /* APEX MANTIS BACK-TO-TOP ENHANCEMENT */
 
-#back-to-top {
+#backToTop {
     opacity: 0;
     visibility: hidden;
     transform: translateY(20px);
     transition: all 0.3s ease;
 }
 
-#back-to-top.show {
+#backToTop.show {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
 }
 
-#back-to-top:hover {
+#backToTop:hover {
     box-shadow:
         0 0 15px rgba(138, 43, 226, 0.6),
         0 0 25px rgba(0, 191, 255, 0.3);
