@@ -48,6 +48,27 @@
         <p>Building Intelligence...</p>
     </div>
 </div>
+
+    <script>
+    // LOADING SCREEN FALLBACK
+
+    function hidePageLoader() {
+        const loader = document.getElementById("page-loader");
+
+        if (loader) {
+            loader.classList.add("loader-hidden");
+
+            setTimeout(() => {
+                loader.remove();
+            }, 700);
+        }
+    }
+
+    window.addEventListener("load", hidePageLoader);
+
+    // Prevent the loading screen from staying indefinitely
+    setTimeout(hidePageLoader, 5000);
+</script>
 <header>
     <div class="logo">
     <img
