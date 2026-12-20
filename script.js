@@ -444,3 +444,11 @@ projectModal.addEventListener("click", function (event) {
         projectModal.classList.remove("active");
     }
 });
+
+// CLOSE PROJECT POPUP WITH ESCAPE KEY
+
+document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+        projectModal.classList.remove("active");
+    }
+});
