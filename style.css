@@ -1506,3 +1506,13 @@ img {
     box-shadow: 0 0 18px rgba(138, 43, 226, 0.4);
     transform: translateY(-4px);
 }
+
+/* FOOTER COPYRIGHT */
+
+.footer-copyright {
+    color: #88889c;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 20px;
+    letter-spacing: 0.5px;
+}
