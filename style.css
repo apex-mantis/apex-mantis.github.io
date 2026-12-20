@@ -955,3 +955,73 @@ nav a:hover::after {
     text-align: center;
     letter-spacing: 1px;
 }
+
+/* MY JOURNEY TIMELINE */
+
+.journey {
+    padding: 90px 8%;
+}
+
+.timeline {
+    max-width: 750px;
+    margin: 50px auto 0;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: 0;
+    height: 100%;
+    width: 2px;
+    background: linear-gradient(#8a2be2, #00bfff);
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 65px;
+    margin-bottom: 35px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: 11px;
+    top: 8px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #8a2be2;
+    border: 3px solid #10101f;
+    box-shadow: 0 0 12px #8a2be2;
+}
+
+.timeline-content {
+    background: #10101f;
+    padding: 25px;
+    border: 1px solid rgba(138, 43, 226, 0.3);
+    border-radius: 14px;
+    transition: 0.3s ease;
+}
+
+.timeline-content:hover {
+    transform: translateX(8px);
+    border-color: #8a2be2;
+}
+
+.timeline-content span {
+    color: #a970ff;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.timeline-content h3 {
+    color: white;
+    margin: 10px 0;
+}
+
+.timeline-content p {
+    color: #b8b8c9;
+    line-height: 1.7;
+}
