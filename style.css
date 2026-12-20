@@ -1960,3 +1960,34 @@ nav a.active::after {
         display: none;
     }
 }
+
+/* SOUND TOGGLE */
+
+#sound-toggle {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    padding: 10px 16px;
+    background: rgba(10, 10, 30, 0.9);
+    color: #a970ff;
+    border: 1px solid #a970ff;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 13px;
+    z-index: 9998;
+    transition: 0.3s ease;
+}
+
+#sound-toggle:hover {
+    background: #a970ff;
+    color: white;
+    box-shadow: 0 0 15px rgba(169, 112, 255, 0.6);
+}
+
+@media (max-width: 600px) {
+    #sound-toggle {
+        bottom: 15px;
+        left: 15px;
+        font-size: 11px;
+    }
+}
