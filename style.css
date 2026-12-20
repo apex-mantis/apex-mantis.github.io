@@ -1643,3 +1643,21 @@ img {
     opacity: 1;
     transform: translateY(0);
 }
+
+/* APEX MANTIS SCROLL PROGRESS BAR */
+
+#scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background: linear-gradient(
+        90deg,
+        #8a2be2,
+        #00bfff
+    );
+    box-shadow: 0 0 12px #00bfff;
+    z-index: 10001;
+    transition: width 0.1s ease;
+}
