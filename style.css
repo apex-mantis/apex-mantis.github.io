@@ -2657,3 +2657,24 @@ footer a:hover {
         text-align: center;
     }
 }
+
+/* CONSISTENT SECTION SPACING */
+
+section:not(.hero) {
+    padding: 100px 8%;
+    box-sizing: border-box;
+}
+
+section h2 {
+    margin-bottom: 20px;
+}
+
+section .section-intro {
+    margin-bottom: 12px;
+}
+
+@media (max-width: 768px) {
+    section:not(.hero) {
+        padding: 75px 6%;
+    }
+}
