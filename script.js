@@ -440,9 +440,7 @@ let lastFocusedButton = null;
 
 detailsButtons.forEach(button => {
     button.addEventListener("click", function () {
-
         lastFocusedButton = this;
-
     });
 });
 
