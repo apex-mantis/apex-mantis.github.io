@@ -1800,3 +1800,47 @@ nav a.active::after {
 .skill-indicator span:nth-child(4) {
     transition-delay: 0.4s;
 }
+
+/* APEX MANTIS PROJECT FILTERS */
+
+.project-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 35px 0;
+}
+
+.filter-btn {
+    padding: 11px 22px;
+    border: 1px solid #8a2be2;
+    border-radius: 8px;
+    background: transparent;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: linear-gradient(90deg, #8a2be2, #00bfff);
+    border-color: #00bfff;
+    box-shadow: 0 0 15px rgba(138, 43, 226, 0.4);
+}
+
+.project-card.hidden {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .project-filters {
+        gap: 10px;
+    }
+
+    .filter-btn {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+}
