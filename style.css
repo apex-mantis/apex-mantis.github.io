@@ -1237,3 +1237,24 @@ nav a {
     visibility: hidden;
     pointer-events: none;
 }
+
+/* TYPING ANIMATION */
+
+.typing-line {
+    color: #a970ff;
+    font-size: 20px;
+    font-weight: bold;
+    min-height: 30px;
+    margin: 15px 0;
+}
+
+.typing-cursor {
+    color: #00bfff;
+    animation: blinkCursor 0.7s infinite;
+}
+
+@keyframes blinkCursor {
+    50% {
+        opacity: 0;
+    }
+}
