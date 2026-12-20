@@ -2088,3 +2088,25 @@ button:hover,
     background: var(--theme-primary);
     color: white;
 }
+
+/* SKILL INDICATOR ANIMATION */
+
+.skill-indicator span {
+    display: inline-block;
+    transform: scale(0.5);
+    opacity: 0.3;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.skill-card.animate-indicators .skill-indicator span {
+    transform: scale(1);
+    opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .skill-indicator span {
+        transition: none;
+        transform: none;
+        opacity: 1;
+    }
+}
