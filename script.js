@@ -44,3 +44,17 @@ const observer = new IntersectionObserver((entries) => {
 sections.forEach((section) => {
     observer.observe(section);
 });
+
+// APEX MANTIS LOADING SCREEN
+
+window.addEventListener("load", function () {
+    const loader = document.getElementById("page-loader");
+
+    if (loader) {
+        loader.classList.add("loader-hidden");
+
+        setTimeout(function () {
+            loader.remove();
+        }, 700);
+    }
+});
