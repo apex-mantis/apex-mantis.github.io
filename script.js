@@ -457,7 +457,6 @@ function closeProjectModal() {
 closeModal.addEventListener("click", closeProjectModal);
 
 });
-});
 
 projectModal.addEventListener("click", function (event) {
     if (event.target === projectModal) {
