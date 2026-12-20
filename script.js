@@ -381,6 +381,14 @@ const projectDetails = {
         technologies: ["Python", "Functions", "Conditionals"],
         status: "Completed",
         github: "https://github.com/apex-mantis/python-learning-journey"
+    },
+
+    dice: {
+        title: "Dice Rolling Game",
+        description: "A Python game that simulates rolling dice using random number generation. It demonstrates loops, user interaction and the random module.",
+        technologies: ["Python", "Random Module", "Loops"],
+        status: "Completed",
+        github: "https://github.com/apex-mantis/dice-rolling-game"
     }
 };
 
