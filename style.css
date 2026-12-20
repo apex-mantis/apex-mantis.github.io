@@ -2095,24 +2095,49 @@ button:hover,
 
 .skill-indicator span {
     display: inline-block;
-    transform: scale(0.5);
-    opacity: 0.3;
-    transition: transform 0.4s ease, opacity 0.4s ease;
+    opacity: 0.2;
+    transform: scale(0.4);
 }
 
 .skill-card.animate-indicators .skill-indicator span {
-    transform: scale(1);
-    opacity: 1;
+    animation: skillDotReveal 0.5s ease forwards;
+}
+
+.skill-card.animate-indicators .skill-indicator span:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.skill-card.animate-indicators .skill-indicator span:nth-child(2) {
+    animation-delay: 0.25s;
+}
+
+.skill-card.animate-indicators .skill-indicator span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.skill-card.animate-indicators .skill-indicator span:nth-child(4) {
+    animation-delay: 0.55s;
+}
+
+@keyframes skillDotReveal {
+    from {
+        opacity: 0.2;
+        transform: scale(0.4);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
     .skill-indicator span {
-        transition: none;
-        transform: none;
+        animation: none !important;
         opacity: 1;
+        transform: none;
     }
 }
-
 /* PROJECT SEARCH */
 
 .project-search {
