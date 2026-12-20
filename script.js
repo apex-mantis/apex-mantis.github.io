@@ -367,3 +367,56 @@ filterButtons.forEach(button => {
     });
 
 });
+
+// PROJECT DETAILS POPUP
+
+const detailsButtons = document.querySelectorAll(".details-btn");
+const projectModal = document.getElementById("project-modal");
+const closeModal = document.getElementById("close-modal");
+
+const projectDetails = {
+    calculator: {
+        title: "Python Calculator",
+        description: "A beginner Python project demonstrating mathematical operations, functions and programming fundamentals.",
+        technologies: ["Python", "Functions", "Conditionals"],
+        status: "Completed",
+        github: "https://github.com/apex-mantis/python-learning-journey"
+    }
+};
+
+detailsButtons.forEach(button => {
+    button.addEventListener("click", function () {
+
+        const project = projectDetails[this.dataset.project];
+
+        if (!project) return;
+
+        document.getElementById("modal-title").textContent = project.title;
+        document.getElementById("modal-description").textContent = project.description;
+        document.getElementById("modal-status").textContent = project.status;
+
+        const technologies = document.getElementById("modal-technologies");
+
+        technologies.innerHTML = "";
+
+        project.technologies.forEach(tech => {
+            const span = document.createElement("span");
+            span.textContent = tech;
+            technologies.appendChild(span);
+        });
+
+        document.getElementById("modal-github").href = project.github;
+
+        projectModal.classList.add("active");
+    });
+});
+
+closeModal.addEventListener("click", function () {
+    projectModal.classList.remove("active");
+});
+
+projectModal.addEventListener("click", function (event) {
+    if (event.target === projectModal) {
+        projectModal.classList.remove("active");
+    }
+});
