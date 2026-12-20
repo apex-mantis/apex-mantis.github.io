@@ -152,3 +152,38 @@ if (document.readyState === "loading") {
 } else {
     startDigitalClock();
 }
+
+// APEX MANTIS FLOATING PARTICLES
+
+const particlesContainer = document.getElementById("particles-container");
+
+if (
+    particlesContainer &&
+    !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+) {
+    for (let i = 0; i < 35; i++) {
+
+        const particle = document.createElement("div");
+
+        particle.classList.add("particle");
+
+        // Random horizontal position
+        particle.style.left = Math.random() * 100 + "%";
+
+        // Random animation duration
+        particle.style.animationDuration =
+            (10 + Math.random() * 15) + "s";
+
+        // Random starting delay
+        particle.style.animationDelay =
+            (Math.random() * 15) + "s";
+
+        // Random particle size
+        const size = 2 + Math.random() * 4;
+
+        particle.style.width = size + "px";
+        particle.style.height = size + "px";
+
+        particlesContainer.appendChild(particle);
+    }
+}
