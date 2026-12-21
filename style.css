@@ -72,9 +72,10 @@ nav a:hover {
 }
 
 .hero h1 span {
-    background: linear-gradient(90deg, #a855f7, #38bdf8);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+   background: linear-gradient(90deg, #a855f7, #38bdf8);
+background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
 }
 
 .description {
