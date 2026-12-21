@@ -413,13 +413,13 @@ const projectDetails = {
         github: "https://github.com/apex-mantis/dice-rolling-game"
     },
 
-        rps: {
-        title: "Rock Paper Scissors",
-        description: "A planned Python game that will explore conditional statements, user input, random choices and game logic.",
-        technologies: ["Python", "Conditionals", "Random Module"],
-        status: "Planned",
-        github: "https://github.com/apex-mantis/python-learning-journey"
-    },
+         rps: {
+    title: "Rock Paper Scissors",
+    description: "An interactive Python game featuring random computer selections, score tracking, input validation and Best-of-5 gameplay with early victory detection.",
+    technologies: ["Python", "Random Module", "While Loops", "Conditionals", "Logical Operators"],
+    status: "Completed",
+    github: "https://github.com/apex-mantis/rock-paper-scissors"
+},
 
         futureAI: {
         title: "Future AI Project",
