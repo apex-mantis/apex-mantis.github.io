@@ -1,20 +1,3 @@
-const backToTop = document.getElementById("backToTop");
-
-window.addEventListener("scroll", function () {
-    if (window.scrollY > 300) {
-        backToTop.style.display = "block";
-    } else {
-        backToTop.style.display = "none";
-    }
-});
-
-backToTop.addEventListener("click", function () {
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
-});
-
 // ACTIVE NAVIGATION EFFECT
 
 const sections = document.querySelectorAll("section[id]");
@@ -672,3 +655,103 @@ if (savedTheme) {
     });
 
 }
+
+// AUTOMATIC PROJECT STATISTICS
+
+function updateProjectStats() {
+    const projects = document.querySelectorAll(".project-card");
+
+    let completed = 0;
+    let inProgress = 0;
+    let upcoming = 0;
+
+    const technologies = new Set();
+
+    projects.forEach(project => {
+        const status = project.querySelector(".project-status");
+
+        if (!status) return;
+
+        const projectStatus = status.textContent.trim().toLowerCase();
+
+        if (projectStatus === "completed") {
+    completed++;
+} else if (projectStatus === "in progress") {
+    inProgress++;
+} else if (
+    projectStatus === "planned" ||
+    projectStatus === "upcoming" ||
+    projectStatus === "coming soon"
+) {
+    upcoming++;
+}
+
+        project.querySelectorAll(".project-tech span").forEach(tech => {
+            technologies.add(tech.textContent.trim());
+        });
+    });
+
+    document.getElementById("completed-count").textContent =
+        String(completed).padStart(2, "0");
+
+    document.getElementById("progress-count").textContent =
+        String(inProgress).padStart(2, "0");
+
+    document.getElementById("upcoming-count").textContent =
+        String(upcoming).padStart(2, "0");
+
+    document.getElementById("technology-count").textContent =
+        String(technologies.size).padStart(2, "0");
+}
+
+document.addEventListener("DOMContentLoaded", updateProjectStats);
+
+// APEX MANTIS - AUTOMATIC PROJECT STATISTICS
+
+function updateProjectStats() {
+    const projects = document.querySelectorAll(".project-card");
+
+    let completed = 0;
+    let inProgress = 0;
+    let upcoming = 0;
+
+    const technologies = new Set();
+
+    projects.forEach(project => {
+        const status = project.querySelector(".project-status");
+
+        if (!status) return;
+
+        const projectStatus = status.textContent.trim().toLowerCase();
+
+        if (projectStatus === "completed") {
+            completed++;
+        } else if (projectStatus === "in progress") {
+            inProgress++;
+        } else if (
+            projectStatus === "planned" ||
+            projectStatus === "upcoming" ||
+            projectStatus === "coming soon"
+        ) {
+            upcoming++;
+        }
+
+        project.querySelectorAll(".project-tech span").forEach(tech => {
+            technologies.add(tech.textContent.trim());
+        });
+    });
+
+    document.getElementById("completed-count").textContent =
+        String(completed).padStart(2, "0");
+
+    document.getElementById("progress-count").textContent =
+        String(inProgress).padStart(2, "0");
+
+    document.getElementById("upcoming-count").textContent =
+        String(upcoming).padStart(2, "0");
+
+    document.getElementById("technology-count").textContent =
+        String(technologies.size).padStart(2, "0");
+}
+
+updateProjectStats();
