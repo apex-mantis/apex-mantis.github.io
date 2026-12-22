@@ -404,6 +404,14 @@ const projectDetails = {
     github: "https://github.com/apex-mantis/rock-paper-scissors"
 },
 
+studentAnalyzer: {
+    title: "Student Performance Analyzer",
+    description: "A Python application that registers student records, validates scores, calculates averages, assigns grades, determines pass or fail status, ranks students and generates class summaries. Student records are saved using JSON.",
+    technologies: ["Python", "JSON", "Functions", "Data Management", "Exception Handling"],
+    status: "Completed",
+    github: "https://github.com/apex-mantis/student-performance-analyzer"
+},
+
         futureAI: {
         title: "Future AI Project",
         description: "An upcoming project focused on exploring artificial intelligence, machine learning and the development of intelligent solutions.",
