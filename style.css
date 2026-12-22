@@ -2774,3 +2774,8 @@ textarea {
 .project-card:hover .project-image {
     transform: scale(1.04);
 }
+
+/* HIDE FILTERED PROJECTS */
+.project-card.hidden {
+    display: none !important;
+}
