@@ -1850,7 +1850,7 @@ nav a.active::after {
 
 /* PROJECT DETAILS POPUP */
 
-.project-modal {
+ .project-modal{
     display: none;
     position: fixed;
     inset: 0;
@@ -1862,6 +1862,8 @@ nav a.active::after {
     align-items: center;
     z-index: 10000;
     padding: 20px;
+    overflow-y: auto;
+    box-sizing: border-box;
 }
 
 .project-modal.active {
@@ -1902,6 +1904,17 @@ nav a.active::after {
     cursor: pointer;
 }
 
+.close-modal:hover {
+    color: #a970ff;
+    transform: scale(1.15);
+    transition: 0.2s ease;
+}
+
+.close-modal:focus-visible {
+    outline: 2px solid #00bfff;
+    outline-offset: 4px;
+}
+
 #modal-technologies span {
     display: inline-block;
     background: rgba(169, 112, 255, 0.15);
@@ -1923,6 +1936,11 @@ nav a.active::after {
     color: #00bfff;
     text-decoration: none;
     font-weight: bold;
+}
+
+#modal-github:hover {
+    color: #a970ff;
+    text-decoration: underline;
 }
 
 @keyframes modalAppear {
