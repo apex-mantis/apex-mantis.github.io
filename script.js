@@ -318,6 +318,7 @@ if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
 const filterButtons = document.querySelectorAll(".filter-btn");
 const projectCards = document.querySelectorAll(".project-card");
 const projectSearch = document.getElementById("project-search");
+const projectSort = document.getElementById("project-sort");
 
 let selectedFilter = "all";
 
@@ -347,6 +348,51 @@ function filterProjects() {
 
     });
 
+    if (projectSort) {
+        sortProjects();
+    }
+
+}
+
+// SORT PROJECTS
+function sortProjects() {
+    const projectGrid = document.querySelector(".project-grid");
+    const cards = Array.from(projectCards);
+    const sortType = projectSort.value;
+
+    cards.sort((a, b) => {
+        const nameA = a.querySelector("h3").textContent.trim();
+        const nameB = b.querySelector("h3").textContent.trim();
+
+        const dateA = a.dataset.date || "";
+        const dateB = b.dataset.date || "";
+
+        if (sortType === "newest" || sortType === "oldest") {
+
+            // Keep projects without dates at the bottom
+            if (!dateA && !dateB) return 0;
+            if (!dateA) return 1;
+            if (!dateB) return -1;
+
+            return sortType === "newest"
+                ? dateB.localeCompare(dateA)
+                : dateA.localeCompare(dateB);
+        }
+
+        if (sortType === "az") {
+            return nameA.localeCompare(nameB);
+        }
+
+        if (sortType === "za") {
+            return nameB.localeCompare(nameA);
+        }
+
+        return 0;
+    });
+
+    cards.forEach(card => {
+        projectGrid.appendChild(card);
+    });
 }
 
 // FILTER BUTTONS
@@ -664,56 +710,6 @@ if (savedTheme) {
 
 }
 
-// AUTOMATIC PROJECT STATISTICS
-
-function updateProjectStats() {
-    const projects = document.querySelectorAll(".project-card");
-
-    let completed = 0;
-    let inProgress = 0;
-    let upcoming = 0;
-
-    const technologies = new Set();
-
-    projects.forEach(project => {
-        const status = project.querySelector(".project-status");
-
-        if (!status) return;
-
-        const projectStatus = status.textContent.trim().toLowerCase();
-
-        if (projectStatus === "completed") {
-    completed++;
-} else if (projectStatus === "in progress") {
-    inProgress++;
-} else if (
-    projectStatus === "planned" ||
-    projectStatus === "upcoming" ||
-    projectStatus === "coming soon"
-) {
-    upcoming++;
-}
-
-        project.querySelectorAll(".project-tech span").forEach(tech => {
-            technologies.add(tech.textContent.trim());
-        });
-    });
-
-    document.getElementById("completed-count").textContent =
-        String(completed).padStart(2, "0");
-
-    document.getElementById("progress-count").textContent =
-        String(inProgress).padStart(2, "0");
-
-    document.getElementById("upcoming-count").textContent =
-        String(upcoming).padStart(2, "0");
-
-    document.getElementById("technology-count").textContent =
-        String(technologies.size).padStart(2, "0");
-}
-
-document.addEventListener("DOMContentLoaded", updateProjectStats);
-
 // APEX MANTIS - AUTOMATIC PROJECT STATISTICS
 
 function updateProjectStats() {
@@ -763,3 +759,8 @@ function updateProjectStats() {
 }
 
 updateProjectStats();
+
+// PROJECT SORTING INPUT
+if (projectSort) {
+    projectSort.addEventListener("change", sortProjects);
+}
